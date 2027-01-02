@@ -10,7 +10,7 @@ NOMI="""PMCs|PMC|Streets of Tarkov|Ground Zero|Factory|Customs|Woods|Interchange
 RN=re.compile(r'"[^"\n]{2,60}"|(?<![\w-])(?:'+'|'.join(re.escape(x) for x in sorted(NOMI,key=len,reverse=True))+r')(?![\w-])')
 # ritocchi all'inglese prima di tradurre
 PRIMA=[(r'^Fixed (?!(?:an?|the|some|several|various|multiple) (?:\w+ )?(?:issue|bug|problem|error)s?\b)','Fixed an issue with '),
-(r'^Fixes$','Bug fixes'),(r'aim(ing)? down sights',r'aim\1'),(r'go(es)? prone',r'lie\1 down'),(r'\bsoftlock','freeze'),
+(r'^Fixes$','Bug fixes'),(r'\ba craft\b','an item crafting'),(r'\bthermal scopes','thermal sights'),(r'\btrunks of','luggage compartments of'),(r'aim(ing)? down sights',r'aim\1'),(r'go(es)? prone',r'lie\1 down'),(r'\bsoftlock','freeze'),
 (r'tooltips?','descriptions'),(r'voice lines','voices'),(r'\bupper\b','jacket'),(r'health resort','resort')]
 # parole dei giocatori al posto di quelle del traduttore
 DOPO=[(r'\bPMCs\b','PMC'),(r'\bScavs\b','Scav'),(r'livello di carattere','livello'),(r'moduli rifugio','moduli del rifugio'),(r"\b([Uu])na rivista",r'\1n caricatore'),(r'\bla rivista','il caricatore'),(r'\bLa rivista','Il caricatore'),(r'\bdella rivista','del caricatore'),
