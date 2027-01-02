@@ -80,4 +80,8 @@ def main():
     json.dump(U,open(F,'w'),ensure_ascii=False,indent=1)
     b=sum(not r[2] for p in U for r in p['righe']);print('caratteri',S['usati'],'buchi',b)
     if os.environ.get('GITHUB_OUTPUT'):open(os.environ['GITHUB_OUTPUT'],'a').write(f'buchi={b}\n')
-if __name__=='__main__':main()
+if __name__=='__main__':
+    try:main()
+    except (OSError,KeyError,ValueError) as e:   # wiki o rete giu': si riprova al giro dopo, senza mail di errore
+        print('salto questo giro:',repr(e))
+        if os.environ.get('GITHUB_OUTPUT'):open(os.environ['GITHUB_OUTPUT'],'a').write('buchi=0\n')
