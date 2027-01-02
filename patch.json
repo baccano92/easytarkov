@@ -1,0 +1,198 @@
+[
+ {
+  "id": "74a3a82cb7",
+  "ver": "1.4.0.1",
+  "data": "30-12-2026",
+  "righe": [
+   [
+    "p",
+    "Balancing changes have been made in the seasonal mode of Escape from Tarkov:",
+    "Cambiamenti di bilanciamento sono stati apportati nella modalità stagionale di Escape from Tarkov:"
+   ],
+   [
+    "li",
+    "Lega medals are no longer required for constructing or upgrading Hideout modules with the \"Ref's Builders\" modifier.",
+    "Le medaglie Lega non sono più necessarie per la costruzione o l'aggiornamento dei moduli rifugio con il modificatore \"Ref's Builders\"."
+   ]
+  ]
+ },
+ {
+  "id": "3ac75457a7",
+  "ver": "1.4.0.1",
+  "data": "30-12-2026",
+  "righe": [
+   [
+    "p",
+    "In seasonal mode, unique Fence operational tasks have been added for players with the \"No Scav Runs\" modifier. These become available at character level 10 and will appear after the next operational task pool refresh.",
+    "In modalità stagionale, sono state aggiunte attività operative Fence uniche per i giocatori con il modificatore \"No Scav Runs\". Questi diventano disponibili al livello di carattere 10 e verranno visualizzati dopo il prossimo aggiornamento del pool di attività operative."
+   ]
+  ]
+ },
+ {
+  "id": "c0236bef1f",
+  "ver": "1.4.0.1",
+  "data": "29-12-2026",
+  "righe": [
+   [
+    "h",
+    "UNTAR hostility rules",
+    "Regole di ostilità UNTAR"
+   ],
+   [
+    "p",
+    "Updated the hostility detection rules for UNTAR forces.",
+    "Aggiornate le regole di rilevamento dell'ostilità per le forze UNTAR."
+   ],
+   [
+    "p",
+    "Now, any PMC who commits an aggressive act, such as shooting or throwing a grenade, is considered a legitimate target for PMCs for a short period of time. This status also applies to all members of their group.",
+    "Ora, qualsiasi PMC che commetta un atto aggressivo, come sparare o lanciare una granata, è considerato un bersaglio legittimo per PMCs per un breve periodo di tempo. Questo status si applica anche a tutti i membri del loro gruppo."
+   ],
+   [
+    "p",
+    "Temporary UNTAR hostility during the check is still active. Without a UNTAR radio, any kill still makes PMCs hostile to UNTAR.",
+    "L'ostilità temporanea di UNTAR durante il controllo è ancora attiva. Senza una radio UNTAR, qualsiasi uccisione rende ancora PMCs ostile a UNTAR."
+   ],
+   [
+    "h",
+    "End of the Line",
+    "End of the Line"
+   ],
+   [
+    "p",
+    "Increased the amount and variety of loot on the location in all game modes.",
+    "Aumentato la quantità e la varietà di loot sulla posizione in tutte le modalità di gioco."
+   ],
+   [
+    "h",
+    "Other changes in seasonal mode",
+    "Altri cambiamenti nella modalità stagionale"
+   ],
+   [
+    "li",
+    "Quick reaction force now only attacks PMCs who are hostile to UNTAR or approach within 3 meters;",
+    "La forza di reazione rapida ora attacca solo PMCs che sono ostili a UNTAR o si avvicinano entro 3 metri;"
+   ],
+   [
+    "li",
+    "Quick reaction force operatives no longer go prone during close-quarters combat;",
+    "Gli agenti della forza di reazione rapida non si sdraiano più durante il combattimento ravvicinato;"
+   ],
+   [
+    "li",
+    "Quick reaction force operatives are now less vulnerable when moving toward a trespasser in a restricted area;",
+    "Gli agenti della forza di reazione rapida sono ora meno vulnerabili quando si muovono verso un trasgressore in un'area ristretta;"
+   ],
+   [
+    "li",
+    "Fixed decals on the doors and trunks of UNTAR vehicles remaining in place when the door is opened;",
+    "Risolto un problema con le decalcomanie sulle porte e sui tronchi dei veicoli UNTAR che rimanevano in posizione quando la porta veniva aperta;"
+   ],
+   [
+    "li",
+    "Fixed the ability to open a detached door on an UNTAR SUV;",
+    "Risolto un problema con la possibilità di aprire una porta staccata su un SUV UNTAR;"
+   ],
+   [
+    "li",
+    "The bonuses of Kleptomaniac and Fast Crafting are now only displayed in the tooltips of their associated skills;",
+    "I bonus di Kleptomaniac e Fast Crafting sono ora visualizzati solo nelle descrizioni delle loro abilità associate;"
+   ],
+   [
+    "li",
+    "Fixed a PMC spawn in the trailer park area on Customs that resulted in an instant raid completion;",
+    "Risolto un problema con una generazione di PMC nell'area del parco dei rimorchi su Customs che ha portato al completamento di un raid istantaneo;"
+   ],
+   [
+    "li",
+    "Fixed an issue where Juice Time did not trigger when drinking certain types of juice;",
+    "Risolto un problema per cui Juice Time non si attivava quando si bevevano determinati tipi di succo;"
+   ],
+   [
+    "li",
+    "Fixed an issue where the names of global modifiers blended into the background on the character screen;",
+    "Risolto un problema in cui i nomi dei modificatori globali si mescolavano allo sfondo della schermata del personaggio;"
+   ],
+   [
+    "li",
+    "Fixed text color on the seasonal rewards screen.",
+    "Risolto un problema con il colore del testo nella schermata delle ricompense stagionali."
+   ],
+   [
+    "h",
+    "Fixes",
+    "Correzioni di bug"
+   ],
+   [
+    "li",
+    "Fixed a freeze while loading into a raid, including after reconnecting;",
+    "Risolto un problema con un blocco durante il caricamento in un raid, anche dopo la riconnessione;"
+   ],
+   [
+    "li",
+    "Fixed a bug that made it impossible to aim down sights in a raid in some cases;",
+    "Risolto un bug che in alcuni casi rendeva impossibile puntare in un raid;"
+   ],
+   [
+    "li",
+    "Fixed a softlock when reloading a magazine while simultaneously loading a cartridge in the inventory;",
+    "Risolto un problema di congelamento durante la ricarica di un caricatore e contemporaneamente il caricamento di una cartuccia nell'inventario;"
+   ],
+   [
+    "li",
+    "Fixed ballistics calculations after a bullet hits armor;",
+    "Risolto un problema con i calcoli balistici dopo che un proiettile colpiva l'armatura;"
+   ],
+   [
+    "li",
+    "Reduced the number of situations where bots incorrectly identified the player's faction in voice lines;",
+    "Ridotto il numero di situazioni in cui i bot hanno identificato erroneamente la fazione del giocatore in voci;"
+   ],
+   [
+    "li",
+    "Fixed missing body fall sound when killing a bot;",
+    "Risolto un problema con il suono di caduta del corpo mancante quando si uccide un bot;"
+   ],
+   [
+    "li",
+    "Fixed acoustics in room 305 of the health resort on Shoreline;",
+    "Risolto un problema con l'acustica nella stanza 305 del resort su Shoreline;"
+   ],
+   [
+    "li",
+    "Restored lens reflections on optics;",
+    "Riflessi di lenti ripristinati sull'ottica;"
+   ],
+   [
+    "li",
+    "The FELIN visor is now displayed correctly through thermal scopes;",
+    "La visiera FELIN viene ora visualizzata correttamente attraverso gli ambiti termici;"
+   ],
+   [
+    "li",
+    "Fixed incorrect arm bending during FAMAS animations on the loading screen;",
+    "Risolto un problema di piegamento del braccio errato durante le animazioni FAMAS sulla schermata di caricamento;"
+   ],
+   [
+    "li",
+    "Refined the first-person glove material for the \"Veteran\" upper;",
+    "Raffinato il materiale del guanto in prima persona per la giacca \"Veteran\";"
+   ],
+   [
+    "li",
+    "Fixed the head material for the Ponomarev appearance and its clipping with masks;",
+    "Risolto un problema con il materiale della testa per l'aspetto Ponomarev e il suo ritaglio con le maschere;"
+   ],
+   [
+    "li",
+    "Fixed an issue causing an error when starting a craft in the Christmas Tree in some cases;",
+    "Risolto un problema che causava un errore durante l'avvio di un'imbarcazione nell'albero di Natale in alcuni casi;"
+   ],
+   [
+    "li",
+    "Fixed Battle Pass reward icons shrinking during the claim animation.",
+    "Risolto un problema con il restringimento delle icone di ricompensa Battle Pass durante l'animazione di richiesta."
+   ]
+  ]
+ }
+]
