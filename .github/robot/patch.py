@@ -17,7 +17,8 @@ DOPO=[(r'\bPMCs\b','PMC'),(r'\bScavs\b','Scav'),(r'livello di carattere','livell
 (r'\bnella rivista','nel caricatore'),(r'\bdelle riviste','dei caricatori'),(r'\ble riviste','i caricatori'),(r'\briviste','caricatori'),(r'\brivista','caricatore'),
 (r"\bun'incursione",'un raid'),(r"\bl'incursione",'il raid'),(r"\b(de|ne|da|a)ll'incursione",r'\1l raid'),(r'\bincursioni','raid'),(r'\bincursione','raid'),
 (r'\bbottino','loot'),(r'\b[Nn]ascondiglio','rifugio'),(r'\bHideout','rifugio'),(r'schermat(a|e) dei caratteri',r'schermat\1 del personaggio'),
-(r'livello personaggio','livello'),(r'mercat(?:o|ino) delle pulci','flea market'),(r'\bcommercianti','mercanti'),(r'\bcommerciante','mercante')]
+(r'\b([Dd]e|[Aa]|[Dd]a|[Ss]u|[Nn]e)gli PMC\b',r'\1i PMC'),(r'\bgli PMC\b','i PMC'),(r'\bGli PMC\b','I PMC'),(r'\bper PMC\b','per i PMC'),(r'\bUNTAR Regole di ostilità','Regole di ostilità degli UNTAR'),(r'Aumentati la quantità','Aumentata la quantità'),(r'operativi Fence','operativi di Fence'),
+(r'punt(o|i) di (?:rientro|rigenerazione|generazione|comparsa)(?: di PMC)?',r'punt\1 di spawn'),(r"(?:nell'area del )?parcheggio per roulotte",'nella zona delle roulotte'),(r';$','.'),(r'livello personaggio','livello'),(r'mercat(?:o|ino) delle pulci','flea market'),(r'\bcommercianti','mercanti'),(r'\bcommerciante','mercante')]
 def pulisci(t):
     t=re.sub(r'<ref.*?</ref>|<!--.*?-->|\{\{[^{}]*\}\}','',t,flags=re.S)
     t=re.sub(r'\[\[(?:File|Image):[^\]]*\]\]','',t);t=re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]',r'\1',t)
