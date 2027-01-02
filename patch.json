@@ -1,0 +1,198 @@
+[
+ {
+  "id": "74a3a82cb7",
+  "ver": "1.4.0.1",
+  "data": "30-12-2026",
+  "righe": [
+   [
+    "p",
+    "Balancing changes have been made in the seasonal mode of Escape from Tarkov:",
+    "Sono state apportate modifiche di bilanciamento nella modalità stagionale di Escape from Tarkov:"
+   ],
+   [
+    "li",
+    "Lega medals are no longer required for constructing or upgrading Hideout modules with the \"Ref's Builders\" modifier.",
+    "Le medaglie Lega non sono più necessarie per costruire o potenziare i moduli del rifugio con il modificatore \"Ref's Builders\"."
+   ]
+  ]
+ },
+ {
+  "id": "3ac75457a7",
+  "ver": "1.4.0.1",
+  "data": "30-12-2026",
+  "righe": [
+   [
+    "p",
+    "In seasonal mode, unique Fence operational tasks have been added for players with the \"No Scav Runs\" modifier. These become available at character level 10 and will appear after the next operational task pool refresh.",
+    "Nella modalità stagionale, sono stati aggiunti compiti operativi Fence esclusivi per i giocatori con il modificatore \"No Scav Runs\". Diventano disponibili al livello 10 e appariranno dopo il successivo aggiornamento del pool di incarichi operativi."
+   ]
+  ]
+ },
+ {
+  "id": "c0236bef1f",
+  "ver": "1.4.0.1",
+  "data": "29-12-2026",
+  "righe": [
+   [
+    "h",
+    "UNTAR hostility rules",
+    "UNTAR Regole di ostilità"
+   ],
+   [
+    "p",
+    "Updated the hostility detection rules for UNTAR forces.",
+    "Aggiornate le regole di rilevamento dell'ostilità per le forze UNTAR."
+   ],
+   [
+    "p",
+    "Now, any PMC who commits an aggressive act, such as shooting or throwing a grenade, is considered a legitimate target for PMCs for a short period of time. This status also applies to all members of their group.",
+    "Ora, qualsiasi PMC che commetta un atto aggressivo, come sparare o lanciare una granata, è considerato un bersaglio legittimo per PMC per un breve periodo di tempo. Questo status si applica anche a tutti i membri del loro gruppo."
+   ],
+   [
+    "p",
+    "Temporary UNTAR hostility during the check is still active. Without a UNTAR radio, any kill still makes PMCs hostile to UNTAR.",
+    "L'ostilità temporanea di UNTAR durante il controllo è ancora attiva. Senza una radio UNTAR, qualsiasi uccisione rende comunque PMC ostile a UNTAR."
+   ],
+   [
+    "h",
+    "End of the Line",
+    "End of the Line"
+   ],
+   [
+    "p",
+    "Increased the amount and variety of loot on the location in all game modes.",
+    "Aumentati la quantità e la varietà di loot nel luogo in tutte le modalità di gioco."
+   ],
+   [
+    "h",
+    "Other changes in seasonal mode",
+    "Altre modifiche alla modalità stagionale"
+   ],
+   [
+    "li",
+    "Quick reaction force now only attacks PMCs who are hostile to UNTAR or approach within 3 meters;",
+    "Ora la forza di reazione rapida attacca solo gli PMC che sono ostili agli UNTAR o si avvicinano a meno di 3 metri;"
+   ],
+   [
+    "li",
+    "Quick reaction force operatives no longer go prone during close-quarters combat;",
+    "Gli operatori della forza di reazione rapida non si sdraiano più durante i combattimenti ravvicinati;"
+   ],
+   [
+    "li",
+    "Quick reaction force operatives are now less vulnerable when moving toward a trespasser in a restricted area;",
+    "Gli operatori della forza di reazione rapida sono ora meno vulnerabili quando si avvicinano a un intruso in un'area riservata;"
+   ],
+   [
+    "li",
+    "Fixed decals on the doors and trunks of UNTAR vehicles remaining in place when the door is opened;",
+    "Risolto un problema per cui le decalcomanie sulle portiere e sui vani bagagli dei veicoli UNTAR rimanevano al loro posto quando la portiera veniva aperta;"
+   ],
+   [
+    "li",
+    "Fixed the ability to open a detached door on an UNTAR SUV;",
+    "Risolto un problema relativo alla possibilità di aprire una portiera staccata su un SUV UNTAR;"
+   ],
+   [
+    "li",
+    "The bonuses of Kleptomaniac and Fast Crafting are now only displayed in the tooltips of their associated skills;",
+    "I bonus di Kleptomaniac e Fast Crafting ora sono visualizzati solo nelle descrizioni delle abilità associate;"
+   ],
+   [
+    "li",
+    "Fixed a PMC spawn in the trailer park area on Customs that resulted in an instant raid completion;",
+    "Risolto un problema con un punto di rientro di PMC nell'area del parcheggio per roulotte su Customs che comportava il completamento istantaneo del raid;"
+   ],
+   [
+    "li",
+    "Fixed an issue where Juice Time did not trigger when drinking certain types of juice;",
+    "Risolto un problema per cui Juice Time non si attivava quando si bevevano determinati tipi di succo;"
+   ],
+   [
+    "li",
+    "Fixed an issue where the names of global modifiers blended into the background on the character screen;",
+    "Risolto un problema per cui i nomi dei modificatori globali si confondevano con lo sfondo nella schermata del personaggio;"
+   ],
+   [
+    "li",
+    "Fixed text color on the seasonal rewards screen.",
+    "Risolto un problema con il colore del testo nella schermata delle ricompense stagionali."
+   ],
+   [
+    "h",
+    "Fixes",
+    "Correzioni di bug"
+   ],
+   [
+    "li",
+    "Fixed a freeze while loading into a raid, including after reconnecting;",
+    "Risolto un problema di blocco durante il caricamento di un raid, anche dopo la riconnessione;"
+   ],
+   [
+    "li",
+    "Fixed a bug that made it impossible to aim down sights in a raid in some cases;",
+    "Risolto un bug che, in alcuni casi, rendeva impossibile mirare durante un raid;"
+   ],
+   [
+    "li",
+    "Fixed a softlock when reloading a magazine while simultaneously loading a cartridge in the inventory;",
+    "Risolto un problema di blocco durante il ricaricamento di un caricatore mentre si inseriva contemporaneamente una cartuccia nell'inventario;"
+   ],
+   [
+    "li",
+    "Fixed ballistics calculations after a bullet hits armor;",
+    "Risolto un problema con i calcoli balistici dopo che un proiettile colpisce un'armatura;"
+   ],
+   [
+    "li",
+    "Reduced the number of situations where bots incorrectly identified the player's faction in voice lines;",
+    "Abbiamo ridotto il numero di situazioni in cui i bot identificavano in modo errato la fazione del giocatore nelle voci;"
+   ],
+   [
+    "li",
+    "Fixed missing body fall sound when killing a bot;",
+    "Risolto un problema relativo all'assenza del suono del corpo che cade quando si uccide un bot;"
+   ],
+   [
+    "li",
+    "Fixed acoustics in room 305 of the health resort on Shoreline;",
+    "Risolto un problema con l'acustica nella stanza 305 del resort su Shoreline;"
+   ],
+   [
+    "li",
+    "Restored lens reflections on optics;",
+    "Ripristinati i riflessi delle lenti sulle ottiche;"
+   ],
+   [
+    "li",
+    "The FELIN visor is now displayed correctly through thermal scopes;",
+    "La visiera FELIN ora viene visualizzata correttamente attraverso i mirini termici;"
+   ],
+   [
+    "li",
+    "Fixed incorrect arm bending during FAMAS animations on the loading screen;",
+    "Risolto un problema relativo all'errata flessione del braccio durante le animazioni del FAMAS nella schermata di caricamento;"
+   ],
+   [
+    "li",
+    "Refined the first-person glove material for the \"Veteran\" upper;",
+    "Rifinito il materiale dei guanti in prima persona per la giacca \"Veteran\";"
+   ],
+   [
+    "li",
+    "Fixed the head material for the Ponomarev appearance and its clipping with masks;",
+    "Risolto un problema con il materiale della testa per l'aspetto di Ponomarev e la sua sovrapposizione con le maschere;"
+   ],
+   [
+    "li",
+    "Fixed an issue causing an error when starting a craft in the Christmas Tree in some cases;",
+    "Risolto un problema che, in alcuni casi, causava un errore all'avvio della creazione di un oggetto nell'Albero di Natale;"
+   ],
+   [
+    "li",
+    "Fixed Battle Pass reward icons shrinking during the claim animation.",
+    "Risolto un problema per cui le icone delle ricompense Battle Pass si rimpicciolivano durante l'animazione di riscossione."
+   ]
+  ]
+ }
+]
